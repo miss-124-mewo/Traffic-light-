@@ -1,0 +1,48 @@
+body {
+  background-color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.trafficlight {
+  background-color: black;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: gray;
+}
+
+.red {
+  background-color: red;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.green {
+  background-color: green;
+}
+
+/* The stand part */
+.stand {
+  width: 20px;
+  height: 150px;
+  background-color: black;
+  margin-top: -10px;
+  border-radius: 5px;
+}
+body {
+    background-color: aqua;
+}
